@@ -1,0 +1,102 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+}
+
+.wrapper {
+    background-color: rgb(215, 204, 204);
+
+}
+
+.navbar {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.nav-logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.nav-items {
+    display: none;
+    list-style: none;
+    gap: 50px
+}
+
+a {
+    text-decoration: none;
+    color: #14171F;
+}
+
+.nav-items a:hover {
+    color: #F9995D;
+}
+
+
+@media (min-width:1024px) {
+    .hamburger {
+        display: none;
+    }
+
+    .nav-items {
+        display: flex;
+    }
+}
+
+
+.reputation-heading {
+    text-align: center;
+    margin:20px 0;
+}
+
+.reputation-card {
+    border: 1px solid gray;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.reputation-content {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.reputation-card-para {
+    width: 252px;
+}
+
+@media (min-width:768px) {
+    .reputation-content {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap:40px;
+
+    }
+
+    .reputation-card {
+        justify-content: start;
+        align-items: start;
+    }
+
+
+}
